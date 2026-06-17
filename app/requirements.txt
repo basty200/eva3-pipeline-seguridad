@@ -8,5 +8,5 @@ Flask-WTF==1.2.1
 prometheus-client==0.20.0
 MarkupSafe==2.1.5
 pytest==8.2.2
-bandit==1.7.9
+bandit==1.9.4
 pip-audit==2.7.3
