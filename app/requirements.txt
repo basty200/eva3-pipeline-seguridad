@@ -9,4 +9,4 @@ prometheus-client==0.20.0
 MarkupSafe==2.1.5
 pytest==8.2.2
 bandit==1.7.9
-pip-audit==2.7.3
+pip-audit==2.10.1
