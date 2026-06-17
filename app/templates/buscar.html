@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscar productos</title>
+</head>
+<body>
+    <h1>Buscar productos</h1>
+    <form method="GET" action="/buscar">
+        <input type="text" name="nombre" value="{{ termino }}" placeholder="Nombre del producto">
+        <button type="submit">Buscar</button>
+    </form>
+    <p>Resultados para: {{ termino }}</p>
+    <ul>
+        {% for r in resultados %}
+        <li>{{ r[1] }} - ${{ r[2] }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Volver</a>
+</body>
+</html>

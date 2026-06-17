@@ -1,0 +1,10 @@
+# Dependencias ORIGINALES con versiones antiguas que contienen
+# vulnerabilidades conocidas (CVE). Sirven como evidencia "antes"
+# para la tarea de Gestion de Dependencias.
+#
+# Flask 1.0.2  -> CVE-2019-1010083 (DoS por XML/JSON malformado en debug)
+# Jinja2 2.10.1 -> CVE-2019-10906 (sandbox bypass)
+# Werkzeug 0.15.4 -> CVE-2019-14322 / CVE-2020-28701 (varios)
+Flask==1.0.2
+Jinja2==2.10.1
+Werkzeug==0.15.4
