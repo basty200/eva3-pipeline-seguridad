@@ -1,7 +1,7 @@
 # Dependencias actualizadas (versiones sin CVEs conocidos a la fecha).
 # Este archivo es gestionado por Dependabot (ver .github/dependabot.yml),
 # que abrira Pull Requests automaticos cuando salgan nuevas versiones seguras.
-Flask==3.0.3
+Flask==3.1.3
 Jinja2==3.1.4
 Werkzeug==3.0.4
 Flask-WTF==1.2.1
